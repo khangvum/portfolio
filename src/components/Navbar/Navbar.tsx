@@ -18,7 +18,12 @@ import { useTheme } from "@mui/material/styles";
 import MenuIcon from "@mui/icons-material/Menu";
 
 import { useLanguage } from "@app/i18n/useLanguage";
-import { getLocalePath, supportedLocales, type Locale } from "@app/i18n/config";
+import {
+  getLocalePath,
+  isCoatOfArmsPath,
+  supportedLocales,
+  type Locale,
+} from "@app/i18n/config";
 
 import "./Navbar.css";
 import coatOfArms from "@app/assets/coat-of-arms.png";
@@ -31,6 +36,7 @@ const Navbar = () => {
   );
   const theme = useTheme();
   const { locale, translations, setLocale } = useLanguage();
+  const homePath = getLocalePath(locale);
 
   const navItems = [
     { label: translations.nav.about, id: "about" },
@@ -38,6 +44,8 @@ const Navbar = () => {
     { label: translations.nav.projects, id: "projects" },
     { label: translations.nav.contact, id: "contact" },
   ];
+  const sectionHref = (id: string) =>
+    `${isCoatOfArmsPath() ? homePath : ""}#${id}`;
 
   const handleDrawerToggle = () => {
     setMobileOpen(!mobileOpen);
@@ -56,11 +64,7 @@ const Navbar = () => {
   };
 
   useEffect(() => {
-    // Target the Hero section
-    const heroSection =
-      document.querySelector("#hero") ||
-      document.querySelector("section") ||
-      document.body.firstElementChild;
+    const heroSection = document.querySelector(".hero-root");
 
     if (!heroSection) return;
 
@@ -100,7 +104,7 @@ const Navbar = () => {
             {/* Clickable Brand Link - Only wraps logo and text */}
             <Box
               component="a"
-              href={getLocalePath(locale)}
+              href={homePath}
               sx={{
                 display: "inline-flex",
                 alignItems: "center",
@@ -133,7 +137,7 @@ const Navbar = () => {
                 color="inherit"
                 className="nav-link"
                 component="a"
-                href={`#${item.id}`}
+                href={sectionHref(item.id)}
               >
                 {item.label}
               </Button>
@@ -226,7 +230,7 @@ const Navbar = () => {
                   onClick={handleDrawerToggle}
                   sx={{ py: 1.5 }}
                   component="a"
-                  href={`#${item.id}`}
+                  href={sectionHref(item.id)}
                 >
                   <ListItemText
                     primary={item.label}
