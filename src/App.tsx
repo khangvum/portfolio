@@ -12,16 +12,13 @@ import {
 import PaletteIcon from "@mui/icons-material/Palette";
 
 import { seasons, type SeasonKey } from "@app/theme";
-import About from "@app/components/About";
-import Experience from "@app/components/Experience";
-import Hero from "@app/components/Hero";
 import Navbar from "@app/components/Navbar";
-import Projects from "@app/components/Projects";
-import Contact from "@app/components/Contact";
 import LoadingScreen from "@app/components/LoadingScreen";
 import NotFound from "@app/components/NotFound";
+import CoatOfArmsPage from "@app/pages/CoatOfArmsPage";
+import HomePage from "@app/pages/HomePage";
 import { fetchApiLiturgicalSeason } from "@app/services/litcal";
-import { isSupportedLocalePath } from "@app/i18n/config";
+import { isCoatOfArmsPath, isSupportedLocalePath } from "@app/i18n/config";
 import { useLanguage } from "@app/i18n/useLanguage";
 import { getThemeStyleVars } from "@app/utils/theme-utils";
 
@@ -35,6 +32,7 @@ function App() {
   const [isLoading, setIsLoading] = useState(true);
   const activeTheme = seasons[currentSeason ?? "ORDINARY"];
   const isSupportedPath = isSupportedLocalePath();
+  const isCoatOfArmsPage = isCoatOfArmsPath();
 
   useEffect(() => {
     const rootStyle = document.documentElement.style;
@@ -104,23 +102,7 @@ function App() {
           }
         >
           <Navbar />
-          <Hero />
-
-          <Box className="page-load-item about-section">
-            <About />
-          </Box>
-
-          <Box className="page-load-item experience-section">
-            <Experience />
-          </Box>
-
-          <Box className="page-load-item projects-section">
-            <Projects />
-          </Box>
-
-          <Box component="footer" className="page-load-item contact-section">
-            <Contact />
-          </Box>
+          {isCoatOfArmsPage ? <CoatOfArmsPage /> : <HomePage />}
         </Box>
 
         <Box className="palette-menu-anchor">
