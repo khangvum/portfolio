@@ -25,7 +25,7 @@ const CoatOfArmsPage = () => {
         }}
       />
 
-      <Box component="div" className="coat-of-arms-content">
+      <Box component="div" className="page-load-item coat-of-arms-content">
         <Box className="arms-container">
           <Box className="coat-of-arms-intro">
             <Typography className="coat-of-arms-intro-copy">
@@ -46,7 +46,9 @@ const CoatOfArmsPage = () => {
         </Box>
       </Box>
 
-      <Contact />
+      <Box className="page-load-item coat-of-arms-contact">
+        <Contact />
+      </Box>
     </Box>
   );
 };
