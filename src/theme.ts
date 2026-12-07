@@ -17,59 +17,72 @@ export const themeTokens = {
 } as const;
 
 const baseTypography = {
-  fontFamily: "'Lora', 'serif'",
+  fontFamily: "'Lora', serif", // 'serif' must be unquoted to be the generic family
   h1: { fontFamily: "'Cinzel', serif", fontWeight: 700 },
   h2: { fontFamily: "'Cinzel', serif", fontWeight: 600 },
 } as const;
 
+interface SeasonPalette {
+  primary: { light?: string; main: string; dark: string };
+  secondary: { light?: string; main: string; dark?: string };
+  background: string;
+  paper?: string;
+}
+
+const make = (p: SeasonPalette): Theme =>
+  createTheme({
+    palette: {
+      // contrastText is left unset so MUI picks white or dark text per color
+      primary: p.primary,
+      secondary: p.secondary,
+      background: p.paper
+        ? { default: p.background, paper: p.paper }
+        : { default: p.background },
+      text: { primary: "#231F20", secondary: "#5A5350" },
+    },
+    typography: baseTypography,
+  });
+
 /** @brief Material UI themes keyed by liturgical season. */
 export const seasons: Record<SeasonKey, Theme> = {
-  ORDINARY: createTheme({
-    palette: {
-      primary: { main: "#006241", dark: "#00391b" },
-      secondary: { main: "#B87F0D" },
-      background: { default: "#f4f1ea" },
-    },
-    typography: baseTypography,
+  ORDINARY: make({
+    primary: { light: "#4F8A6A", main: "#1F5C3F", dark: "#123B28" },
+    secondary: { light: "#D9B65C", main: "#B8901F", dark: "#8F6200" },
+    background: "#F3F1E8",
+    paper: "#FBFAF5",
   }),
-  ADVENT: createTheme({
-    palette: {
-      primary: { main: "#4B0082", dark: "#1A0F24" },
-      secondary: { main: "#D4AF37" },
-      background: { default: "#f0edf5" },
-    },
-    typography: baseTypography,
+
+  ADVENT: make({
+    primary: { light: "#6B58A8", main: "#3B2A7A", dark: "#20154A" },
+    secondary: { light: "#E0C36A", main: "#C9A227", dark: "#8F6F0E" },
+    background: "#F1EEF8",
+    paper: "#FAF8FD",
   }),
-  LENT: createTheme({
-    palette: {
-      primary: { main: "#432E54", dark: "#301934" },
-      secondary: { main: "#D4AF37" },
-      background: { default: "#E8E6E1" },
-    },
-    typography: baseTypography,
+
+  LENT: make({
+    primary: { light: "#85709A", main: "#5A4468", dark: "#2E2236" },
+    secondary: { light: "#C4AA78", main: "#A98B4F", dark: "#7A6330" },
+    background: "#ECE8E4",
+    paper: "#F6F3F0",
   }),
-  ROSE: createTheme({
-    palette: {
-      primary: { main: "#964B58", dark: "#5E2F37" },
-      secondary: { main: "#D4AF37" },
-      background: { default: "#f7f2f2" },
-    },
-    typography: baseTypography,
+
+  ROSE: make({
+    primary: { main: "#964B58", dark: "#5E2F37" },
+    secondary: { main: "#D4AF37" },
+    background: "#f7f2f2",
   }),
-  MARTYRDOM: createTheme({
-    palette: {
-      primary: { main: "#8B0000", dark: "#4A0404" },
-      secondary: { main: "#D4AF37" },
-      background: { default: "#f5f2f2" },
-    },
-    typography: baseTypography,
+
+  MARTYRDOM: make({
+    primary: { light: "#D0504F", main: "#A4161A", dark: "#5C0A0D" },
+    secondary: { light: "#E0C36A", main: "#C9A227", dark: "#8F6F0E" },
+    background: "#FAF1EF",
+    paper: "#FFF8F6",
   }),
-  SOLEMNITIES: createTheme({
-    palette: {
-      primary: { main: "#f2efde", dark: "#2C2C2C" },
-      secondary: { main: "#D4AF37" },
-      background: { default: "#FFFAF0" },
-    },
-    typography: baseTypography,
+
+  SOLEMNITIES: make({
+    primary: { light: "#B8975A", main: "#7A5420", dark: "#2B2520" },
+    secondary: { light: "#E8CF7A", main: "#D4AF37", dark: "#A8841C" },
+    background: "#FFFBF0",
+    paper: "#FFFFFF",
   }),
 };
