@@ -16,31 +16,39 @@
 .page-loaded .page-load-item {
   opacity: 0;
   transform: translateY(18px);
-  animation: page-section-enter 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: page-section-enter 0.975s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 .page-loaded > .navbar-root {
-  animation-delay: 0.05s;
+  animation-delay: 0.075s;
 }
 
 .page-loaded > .hero-root {
-  animation-delay: 0.15s;
+  animation-delay: 0.225s;
 }
 
 .page-loaded > .about-section {
-  animation-delay: 0.25s;
+  animation-delay: 0.375s;
 }
 
 .page-loaded > .experience-section {
-  animation-delay: 0.35s;
+  animation-delay: 0.525s;
 }
 
 .page-loaded > .projects-section {
-  animation-delay: 0.45s;
+  animation-delay: 0.675s;
 }
 
 .page-loaded > .contact-section {
-  animation-delay: 0.55s;
+  animation-delay: 0.825s;
+}
+
+.page-loaded .coat-of-arms-content {
+  animation-delay: 0.375s;
+}
+
+.page-loaded .coat-of-arms-contact {
+  animation-delay: 0.525s;
 }
 
 @keyframes page-section-enter {
