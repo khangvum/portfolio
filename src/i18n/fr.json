@@ -22,7 +22,34 @@
   "hero": {
     "imageAlt": "Armoiries de Khang Vu",
     "subtitle": "Développeur | Automatisation | Infrastructure as Code",
-    "button": "Me contacter"
+    "button": "Explication des armoiries"
+  },
+  "coatOfArms": {
+    "title": "Explication des armoiries",
+    "subtitle": "Foi | Héritage | Patrie",
+    "intro": "L'écu est écartelé par une croix en forme de bambou, par laquelle la Croix du Christ est unie à la résilience du peuple vietnamien, qui plie sans rompre. L'écu est surmonté d'une mitre ecclésiastique, par laquelle ces armoiries sont marquées comme celles d'un fils de l'Église catholique.",
+    "firstQuarter": {
+      "label": "Premier quartier · Dextre du chef",
+      "name": "Le Canada",
+      "description": "Une feuille d'érable d'or est représentée sur un champ blanc. La feuille est reconnue comme l'emblème du Canada, terre où le porteur est actuellement établi. Le blanc et l'or sont tirés des couleurs nationales et des couleurs de l'Église."
+    },
+    "secondQuarter": {
+      "label": "Deuxième quartier · Senestre du chef",
+      "name": "Les martyrs vietnamiens",
+      "description": "Un dragon d'or, accompagné d'instruments de martyre croisés et d'une palme, est posé sur un champ rouge. Le rouge est la couleur du martyre et du drapeau vietnamien. Le dragon est considéré comme le symbole le plus ancien du Vietnam et est associé à l'origine du peuple Lạc Việt ainsi qu'à Thăng Long, « le dragon ascendant ». La palme est comprise comme le signe de la victoire du martyr. Par ces figures, les 117 martyrs vietnamiens, canonisés en 1988 et commémorés le 24 novembre, sont honorés."
+    },
+    "thirdQuarter": {
+      "label": "Troisième quartier · Dextre de la pointe",
+      "name": "Le baptême et la vocation apostolique",
+      "description": "Un poisson est représenté sur des vagues bleues. Le poisson est identifié à l'Ichthys, ancien symbole chrétien par lequel est rappelée la vocation des Apôtres comme pêcheurs d'hommes. Les eaux sont réputées représenter le baptême ainsi que la mer traversée au cours du voyage entre le Vietnam et le Canada."
+    },
+    "fourthQuarter": {
+      "label": "Quatrième quartier · Senestre de la pointe",
+      "name": "L'espérance et le Saint-Esprit",
+      "description": "Des montagnes d'or sont dressées sur un champ vert, au-dessus duquel une colombe et un aigle sont représentés. Le vert est considéré comme la couleur de l'espérance et du Temps ordinaire. Les montagnes sont rapprochées de celles des Écritures (le Sinaï, le Thabor et le Sermon sur la montagne), ainsi que des hauts plateaux du Vietnam et des chaînes du Canada. La colombe est identifiée au Saint-Esprit. L'aigle est associé à saint Jean l'Évangéliste ainsi qu'aux oiseaux gravés sur les anciens tambours de bronze du Vietnam."
+    },
+    "summary": "Par la croix de bambou, la Croix du Christ est unie à la résilience vietnamienne.",
+    "home": "Retour à l'accueil"
   },
   "about": {
     "title": "La Genèse",
