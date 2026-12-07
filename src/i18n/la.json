@@ -22,7 +22,34 @@
   "hero": {
     "imageAlt": "Stemma Khang Vu",
     "subtitle": "Programmator | Automatio | Infrastructure as Code",
-    "button": "Alloquere Me"
+    "button": "Explicatio Insignium"
+  },
+  "coatOfArms": {
+    "title": "Explicatio Insignium",
+    "subtitle": "Fides | Hereditas | Patria",
+    "intro": "Scutum cruce bambusi formam habente in quattuor partes dividitur; hac Crux Christi cum constantia populi Vietnamici coniungitur, qui flectitur sed non frangitur. Scutum mitra ecclesiastica superatur, qua insignia ut filii Ecclesiae Catholicae notantur.",
+    "firstQuarter": {
+      "label": "Primum quarterium · Dexter capitis",
+      "name": "Canada",
+      "description": "Folium acernum aureum in campo albo depictum est. Folium insigne Canadae agnoscitur, terrae in qua gestator nunc habitat. Albus color et aurum ex coloribus nationalibus et coloribus Ecclesiae sumuntur."
+    },
+    "secondQuarter": {
+      "label": "Secundum quarterium · Sinister capitis",
+      "name": "Martyres Vietnamici",
+      "description": "Draco aureus, instrumentis martyrii decussatis atque palma coniunctus, in campo rubro positus est. Rubrum est color martyrii et vexilli Vietnamici. Draco antiquissimum Vietnamiae insigne habetur atque cum origine populi Lạc Việt et cum Thăng Long, «dracone ascendente», coniungitur. Palma victoriae martyris signum intellegitur. His figuris centum septendecim martyres Vietnamici, anno 1988 canonizati atque die XXIV Novembris commemorati, honorantur."
+    },
+    "thirdQuarter": {
+      "label": "Tertium quarterium · Dexter basis",
+      "name": "Baptismus et vocatio Apostolica",
+      "description": "Piscis super undas caeruleas depictus est. Piscis Ichthys, vetus Christianorum signum, habetur, quo vocatio Apostolorum ut piscatorum hominum commemoratur. Aquae Baptismum atque mare in itinere inter Vietnam et Canadam traiectum repraesentare intelleguntur."
+    },
+    "fourthQuarter": {
+      "label": "Quartum quarterium · Sinister basis",
+      "name": "Spes et Spiritus Sanctus",
+      "description": "Montes aurei in campo viridi elevantur, supra quem columba et aquila depictae sunt. Viride color spei et Temporis per annum habetur. Montes illi Scripturae (Sina, Thabor et Sermo in monte) similes habentur, atque montibus Vietnamiae et iugis Canadae. Columba cum Spiritu Sancto identificatur. Aquila cum sancto Ioanne Evangelista atque avibus in antiquis tympanis aeneis Vietnamiae insculptis coniungitur."
+    },
+    "summary": "Per crucem bambusi, Crux Christi cum constantia Vietnamica coniungitur.",
+    "home": "Ad paginam principalem"
   },
   "about": {
     "title": "Genesis",
