@@ -22,7 +22,34 @@
   "hero": {
     "imageAlt": "Khang Vu coat of arms",
     "subtitle": "Developer | Automation | Infrastructure as Code",
-    "button": "Get in Touch"
+    "button": "Explanation of the Arms"
+  },
+  "coatOfArms": {
+    "title": "Explanation of the Arms",
+    "subtitle": "Faith | Heritage | Homeland",
+    "intro": "The shield is quartered by a cross in the form of bamboo, by which the Cross of Christ is united with the resilience of the Vietnamese people, who bend but do not break. The shield is surmounted by an ecclesiastical mitre, by which the arms are marked as those of a son of the Catholic Church.",
+    "firstQuarter": {
+      "label": "First quarter · Dexter chief",
+      "name": "Canada",
+      "description": "A golden maple leaf is displayed upon a field of white. The leaf is recognized as the emblem of Canada, the land in which the bearer is presently established. The white and gold are drawn from the national colours and the colours of the Church."
+    },
+    "secondQuarter": {
+      "label": "Second quarter · Sinister chief",
+      "name": "The Vietnamese Martyrs",
+      "description": "A golden dragon, together with crossed instruments of martyrdom and a palm branch, is set upon a field of red. Red is the colour of martyrdom and of the Vietnamese flag. The dragon is regarded as the most ancient symbol of Vietnam, and is associated with the origin of the Lạc Việt people and with Thăng Long, “the ascending dragon”. The palm branch is understood as the sign of the martyr's victory. By these charges, the 117 Vietnamese Martyrs, canonized in 1988 and commemorated on November 24, are honoured."
+    },
+    "thirdQuarter": {
+      "label": "Third quarter · Dexter base",
+      "name": "Baptism & Apostolic Calling",
+      "description": "A fish is shown upon waves of blue. The fish is identified as the Ichthys, an early Christian symbol, by which the calling of the Apostles as fishers of men is recalled. The waters are understood to represent Baptism, as well as the sea crossed in the journey between Vietnam and Canada."
+    },
+    "fourthQuarter": {
+      "label": "Fourth quarter · Sinister base",
+      "name": "Hope & the Holy Spirit",
+      "description": "Golden mountains are raised upon a field of green, over which a dove and an eagle are displayed. Green is regarded as the colour of hope and of Ordinary Time. The mountains are likened to those of Scripture (Sinai, Tabor and the Sermon on the Mount), as well as to the highlands of Vietnam and the ranges of Canada. The dove is identified with the Holy Spirit. The eagle is associated with Saint John the Evangelist, and also with the birds engraved on the ancient bronze drums of Vietnam."
+    },
+    "summary": "Through the bamboo cross, the Cross of Christ is united with Vietnamese resilience.",
+    "home": "Return to home"
   },
   "about": {
     "title": "The Genesis",
