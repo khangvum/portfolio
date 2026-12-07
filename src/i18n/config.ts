@@ -48,6 +48,24 @@ export const getLocalePath = (locale: Locale): string =>
   locale === "en" ? "/" : `/${locale}/`;
 
 /**
+ * @brief Builds the canonical path for the coat of arms page in a locale.
+ * @param locale - The locale to encode in the path.
+ * @returns The localized coat of arms page path.
+ */
+export const getCoatOfArmsPath = (locale: Locale): string =>
+  locale === "en" ? "/coat-of-arms" : `/${locale}/coat-of-arms`;
+
+/**
+ * @brief Determines whether a pathname identifies the coat of arms page.
+ * @param pathname - The pathname to inspect.
+ * @returns Whether the pathname identifies the coat of arms page.
+ */
+export const isCoatOfArmsPath = (
+  pathname = window.location.pathname,
+): boolean =>
+  supportedLocales.some((locale) => pathname === getCoatOfArmsPath(locale));
+
+/**
  * @brief Determines whether a pathname is a supported locale entry point.
  * @param pathname - The pathname to inspect.
  * @returns Whether the pathname identifies a supported locale.
@@ -58,8 +76,10 @@ export const isSupportedLocalePath = (
   supportedLocales.some((locale) => {
     const localePath = getLocalePath(locale);
     return locale === "en"
-      ? pathname === localePath
-      : pathname === localePath || pathname === localePath.slice(0, -1);
+      ? pathname === localePath || pathname === getCoatOfArmsPath(locale)
+      : pathname === localePath ||
+          pathname === localePath.slice(0, -1) ||
+          pathname === getCoatOfArmsPath(locale);
   });
 
 /** @brief Resolves the locale used during the initial application render. */

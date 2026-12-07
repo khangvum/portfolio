@@ -22,7 +22,34 @@
   "hero": {
     "imageAlt": "Stemma di Khang Vu",
     "subtitle": "Sviluppatore | Automazione | Infrastructure as Code",
-    "button": "Contattami"
+    "button": "Spiegazione dello stemma"
+  },
+  "coatOfArms": {
+    "title": "Spiegazione dello stemma",
+    "subtitle": "Fede | Eredità | Patria",
+    "intro": "Lo scudo è inquartato da una croce a forma di bambù, mediante la quale la Croce di Cristo è unita alla resilienza del popolo vietnamita, che si piega ma non si spezza. Lo scudo è sormontato da una mitra ecclesiastica, dalla quale le armi sono contraddistinte come quelle di un figlio della Chiesa cattolica.",
+    "firstQuarter": {
+      "label": "Primo quarto · Destro del capo",
+      "name": "Canada",
+      "description": "Una foglia d'acero d'oro è raffigurata su un campo bianco. La foglia è riconosciuta come emblema del Canada, terra in cui il portatore risiede attualmente. Il bianco e l'oro sono tratti dai colori nazionali e dai colori della Chiesa."
+    },
+    "secondQuarter": {
+      "label": "Secondo quarto · Sinistro del capo",
+      "name": "I martiri vietnamiti",
+      "description": "Un drago d'oro, insieme a strumenti del martirio incrociati e a un ramo di palma, è posto su un campo rosso. Il rosso è il colore del martirio e della bandiera vietnamita. Il drago è considerato il simbolo più antico del Vietnam ed è associato alle origini del popolo Lạc Việt e a Thăng Long, «il drago ascendente». Il ramo di palma è inteso come segno della vittoria del martire. Con queste figure sono onorati i 117 martiri vietnamiti, canonizzati nel 1988 e commemorati il 24 novembre."
+    },
+    "thirdQuarter": {
+      "label": "Terzo quarto · Destro della punta",
+      "name": "Il battesimo e la vocazione apostolica",
+      "description": "Un pesce è raffigurato sulle onde azzurre. Il pesce è identificato con l'Ichthys, antico simbolo cristiano mediante il quale è richiamata la vocazione degli Apostoli a essere pescatori di uomini. Si ritiene che le acque rappresentino il Battesimo e il mare attraversato durante il viaggio tra Vietnam e Canada."
+    },
+    "fourthQuarter": {
+      "label": "Quarto quarto · Sinistro della punta",
+      "name": "La speranza e lo Spirito Santo",
+      "description": "Montagne d'oro si ergono su un campo verde, sul quale sono raffigurate una colomba e un'aquila. Il verde è considerato il colore della speranza e del Tempo Ordinario. Le montagne sono accostate a quelle delle Scritture (Sinai, Tabor e il Discorso della montagna), nonché agli altopiani del Vietnam e alle catene montuose del Canada. La colomba è identificata con lo Spirito Santo. L'aquila è associata a San Giovanni Evangelista e agli uccelli incisi sugli antichi tamburi di bronzo del Vietnam."
+    },
+    "summary": "Mediante la croce di bambù, la Croce di Cristo è unita alla resilienza vietnamita.",
+    "home": "Torna alla pagina iniziale"
   },
   "about": {
     "title": "La Genesi",

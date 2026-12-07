@@ -15,6 +15,8 @@ export const getThemeStyleVars = (
   "--primary-main": theme.palette.primary.main,
   "--primary-dark": theme.palette.primary.dark,
   "--secondary-main": theme.palette.secondary.main,
+  "--paper-bg":
+    theme.palette.background.paper || theme.palette.background.default,
   "--secondary-light":
     theme.palette.secondary.light || themeTokens.fallbackSecondaryLight,
   "--text-parchment": themeTokens.parchment,

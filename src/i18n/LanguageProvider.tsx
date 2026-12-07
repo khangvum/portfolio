@@ -8,8 +8,10 @@ import {
 
 import {
   getInitialLocale,
+  getCoatOfArmsPath,
   getLocalePath,
   getLocaleFromPath,
+  isCoatOfArmsPath,
   translations,
 } from "./config";
 import { LanguageContext } from "./LanguageContext";
@@ -38,15 +40,19 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
 
   const setLocale = useCallback(
     (nextLocale: typeof locale) => {
+      const nextPath = isCoatOfArmsPath()
+        ? getCoatOfArmsPath(nextLocale)
+        : getLocalePath(nextLocale);
+
       if (nextLocale === locale) {
-        if (window.location.pathname !== getLocalePath(nextLocale)) {
-          window.location.assign(getLocalePath(nextLocale));
+        if (window.location.pathname !== nextPath) {
+          window.location.assign(nextPath);
         }
 
         return;
       }
 
-      window.history.pushState({}, "", getLocalePath(nextLocale));
+      window.history.pushState({}, "", nextPath);
       setLocaleState(nextLocale);
       window.scrollTo({ top: 0 });
     },

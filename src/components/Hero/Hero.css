@@ -106,10 +106,17 @@
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
+.hero-button:focus-visible {
+  outline: 3px solid var(--text-color);
+  outline-offset: 4px;
+}
+
 /* Mobile Responsiveness (Center-align when stacked) */
 @media (max-width: 899px) {
   .hero-content-col {
     text-align: center !important;
+    /* Equalizes stacked hero height when page titles wrap differently. */
+    min-height: 268px;
   }
 
   .hero-divider {
