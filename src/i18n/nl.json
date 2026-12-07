@@ -22,7 +22,34 @@
   "hero": {
     "imageAlt": "Wapenschild van Khang Vu",
     "subtitle": "Ontwikkelaar | Automatisering | Infrastructure as Code",
-    "button": "Neem contact op"
+    "button": "Uitleg van het wapen"
+  },
+  "coatOfArms": {
+    "title": "Uitleg van het wapen",
+    "subtitle": "Geloof | Erfgoed | Vaderland",
+    "intro": "Het schild is gevierendeeld door een kruis in de vorm van bamboe, waardoor het kruis van Christus wordt verenigd met de veerkracht van het Vietnamese volk, dat buigt maar niet breekt. Het schild wordt bekroond door een kerkelijke mijter, waardoor het wapen als dat van een zoon van de katholieke Kerk wordt gekenmerkt.",
+    "firstQuarter": {
+      "label": "Eerste kwartier · Heraldisch rechtsboven",
+      "name": "Canada",
+      "description": "Een gouden esdoornblad is afgebeeld op een wit veld. Het blad wordt erkend als het embleem van Canada, het land waar de drager momenteel gevestigd is. Het wit en goud zijn ontleend aan de nationale kleuren en de kleuren van de Kerk."
+    },
+    "secondQuarter": {
+      "label": "Tweede kwartier · Heraldisch linksboven",
+      "name": "De Vietnamese martelaren",
+      "description": "Een gouden draak, samen met gekruiste martelwerktuigen en een palmtak, is op een rood veld geplaatst. Rood is de kleur van het martelaarschap en van de Vietnamese vlag. De draak wordt beschouwd als het oudste symbool van Vietnam en wordt verbonden met de oorsprong van het Lạc Việt-volk en met Thăng Long, «de opstijgende draak». De palmtak wordt opgevat als teken van de overwinning van de martelaar. Met deze stukken worden de 117 Vietnamese martelaren geëerd, die in 1988 heilig zijn verklaard en op 24 november worden herdacht."
+    },
+    "thirdQuarter": {
+      "label": "Derde kwartier · Heraldisch rechtsonder",
+      "name": "Het doopsel en de apostolische roeping",
+      "description": "Een vis is afgebeeld op blauwe golven. De vis wordt aangeduid als de Ichthys, een vroegchristelijk symbool waardoor de roeping van de apostelen als vissers van mensen wordt herdacht. De wateren worden geacht het doopsel en de zee te verbeelden die tijdens de reis tussen Vietnam en Canada is overgestoken."
+    },
+    "fourthQuarter": {
+      "label": "Vierde kwartier · Heraldisch linksonder",
+      "name": "Hoop en de Heilige Geest",
+      "description": "Gouden bergen zijn verheven op een groen veld, waarboven een duif en een adelaar zijn afgebeeld. Groen wordt beschouwd als de kleur van hoop en van de Tijd door het jaar. De bergen worden vergeleken met die uit de Schrift (de Sinaï, de Tabor en de Bergrede), evenals met de hooglanden van Vietnam en de bergketens van Canada. De duif wordt vereenzelvigd met de Heilige Geest. De adelaar wordt in verband gebracht met Sint-Jan de Evangelist en met de vogels die op de oude bronzen trommels van Vietnam zijn gegraveerd."
+    },
+    "summary": "Door het bamboekruis wordt het kruis van Christus verenigd met de Vietnamese veerkracht.",
+    "home": "Terug naar de startpagina"
   },
   "about": {
     "title": "De Genesis",
