@@ -22,10 +22,11 @@
   "hero": {
     "imageAlt": "Stemma Khang Vu",
     "subtitle": "Programmator | Automatio | Infrastructure as Code",
-    "button": "Explicatio Insignium"
+    "button": "Insignia"
   },
   "coatOfArms": {
-    "title": "Explicatio Insignium",
+    "title": "Insignia",
+    "navLabel": "Insignia",
     "subtitle": "Fides | Hereditas | Patria",
     "intro": "Scutum cruce bambusi formam habente in quattuor partes dividitur; hac Crux Christi cum constantia populi Vietnamici coniungitur, qui flectitur sed non frangitur. Scutum mitra ecclesiastica superatur, qua insignia ut filii Ecclesiae Catholicae notantur.",
     "firstQuarter": {
