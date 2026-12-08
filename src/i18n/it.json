@@ -22,10 +22,11 @@
   "hero": {
     "imageAlt": "Stemma di Khang Vu",
     "subtitle": "Sviluppatore | Automazione | Infrastructure as Code",
-    "button": "Spiegazione dello stemma"
+    "button": "Stemma"
   },
   "coatOfArms": {
-    "title": "Spiegazione dello stemma",
+    "title": "Stemma",
+    "navLabel": "Stemma",
     "subtitle": "Fede | Eredità | Patria",
     "intro": "Lo scudo è inquartato da una croce a forma di bambù, mediante la quale la Croce di Cristo è unita alla resilienza del popolo vietnamita, che si piega ma non si spezza. Lo scudo è sormontato da una mitra ecclesiastica, dalla quale le armi sono contraddistinte come quelle di un figlio della Chiesa cattolica.",
     "firstQuarter": {

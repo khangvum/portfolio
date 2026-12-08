@@ -22,10 +22,11 @@
   "hero": {
     "imageAlt": "Khang Vu coat of arms",
     "subtitle": "Developer | Automation | Infrastructure as Code",
-    "button": "Explanation of the Arms"
+    "button": "Coat of Arms"
   },
   "coatOfArms": {
-    "title": "Explanation of the Arms",
+    "title": "Coat of Arms",
+    "navLabel": "Coat of Arms",
     "subtitle": "Faith | Heritage | Homeland",
     "intro": "The shield is quartered by a cross in the form of bamboo, by which the Cross of Christ is united with the resilience of the Vietnamese people, who bend but do not break. The shield is surmounted by an ecclesiastical mitre, by which the arms are marked as those of a son of the Catholic Church.",
     "firstQuarter": {

@@ -37,15 +37,20 @@ const Navbar = () => {
   const theme = useTheme();
   const { locale, translations, setLocale } = useLanguage();
   const homePath = getLocalePath(locale);
+  const isCoatOfArmsPage = isCoatOfArmsPath();
 
-  const navItems = [
-    { label: translations.nav.about, id: "about" },
-    { label: translations.nav.experience, id: "experience" },
-    { label: translations.nav.projects, id: "projects" },
-    { label: translations.nav.contact, id: "contact" },
-  ];
-  const sectionHref = (id: string) =>
-    `${isCoatOfArmsPath() ? homePath : ""}#${id}`;
+  const navItems = isCoatOfArmsPage
+    ? [
+        { label: translations.coatOfArms.navLabel, id: "arms-explanation" },
+        { label: translations.nav.contact, id: "contact" },
+      ]
+    : [
+        { label: translations.nav.about, id: "about" },
+        { label: translations.nav.experience, id: "experience" },
+        { label: translations.nav.projects, id: "projects" },
+        { label: translations.nav.contact, id: "contact" },
+      ];
+  const sectionHref = (id: string) => `#${id}`;
 
   const handleDrawerToggle = () => {
     setMobileOpen(!mobileOpen);
