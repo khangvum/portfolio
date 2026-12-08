@@ -22,10 +22,11 @@
   "hero": {
     "imageAlt": "Wapenschild van Khang Vu",
     "subtitle": "Ontwikkelaar | Automatisering | Infrastructure as Code",
-    "button": "Uitleg van het wapen"
+    "button": "Wapen"
   },
   "coatOfArms": {
-    "title": "Uitleg van het wapen",
+    "title": "Wapen",
+    "navLabel": "Wapen",
     "subtitle": "Geloof | Erfgoed | Vaderland",
     "intro": "Het schild is gevierendeeld door een kruis in de vorm van bamboe, waardoor het kruis van Christus wordt verenigd met de veerkracht van het Vietnamese volk, dat buigt maar niet breekt. Het schild wordt bekroond door een kerkelijke mijter, waardoor het wapen als dat van een zoon van de katholieke Kerk wordt gekenmerkt.",
     "firstQuarter": {
