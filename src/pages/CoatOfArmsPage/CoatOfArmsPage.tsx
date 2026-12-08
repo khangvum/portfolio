@@ -25,7 +25,11 @@ const CoatOfArmsPage = () => {
         }}
       />
 
-      <Box component="div" className="page-load-item coat-of-arms-content">
+      <Box
+        component="div"
+        id="arms-explanation"
+        className="page-load-item coat-of-arms-content"
+      >
         <Box className="arms-container">
           <Box className="coat-of-arms-intro">
             <Typography className="coat-of-arms-intro-copy">
