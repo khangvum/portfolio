@@ -22,10 +22,11 @@
   "hero": {
     "imageAlt": "Armoiries de Khang Vu",
     "subtitle": "Développeur | Automatisation | Infrastructure as Code",
-    "button": "Explication des armoiries"
+    "button": "Armoiries"
   },
   "coatOfArms": {
-    "title": "Explication des armoiries",
+    "title": "Armoiries",
+    "navLabel": "Armoiries",
     "subtitle": "Foi | Héritage | Patrie",
     "intro": "L'écu est écartelé par une croix en forme de bambou, par laquelle la Croix du Christ est unie à la résilience du peuple vietnamien, qui plie sans rompre. L'écu est surmonté d'une mitre ecclésiastique, par laquelle ces armoiries sont marquées comme celles d'un fils de l'Église catholique.",
     "firstQuarter": {
