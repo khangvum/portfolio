@@ -150,7 +150,7 @@
       },
       {
         "title": "NixOS-WSL Configuration",
-        "description": "A NixOS 26.05 configuration tailored for running within Windows Subsystem for Linux (WSL)."
+        "description": "A NixOS 26.11 configuration tailored for running within Windows Subsystem for Linux (WSL)."
       },
       {
         "title": "Expression Evaluator",
