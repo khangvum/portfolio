@@ -17,5 +17,5 @@ jobs:
   dependency-audit:
     uses: khangvum/workflows/.github/workflows/dependency-audit.yml@main
     with:
-      node-version: '24'
+      node-version: '26'
       audit-level: 'high'

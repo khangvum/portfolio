@@ -63,7 +63,9 @@ export const getCoatOfArmsPath = (locale: Locale): string =>
 export const isCoatOfArmsPath = (
   pathname = window.location.pathname,
 ): boolean =>
-  supportedLocales.some((locale) => pathname === getCoatOfArmsPath(locale));
+  supportedLocales.some(
+    (locale) => pathname.replace(/\/+$/, "") === getCoatOfArmsPath(locale),
+  );
 
 /**
  * @brief Determines whether a pathname is a supported locale entry point.
@@ -74,12 +76,12 @@ export const isSupportedLocalePath = (
   pathname = window.location.pathname,
 ): boolean =>
   supportedLocales.some((locale) => {
-    const localePath = getLocalePath(locale);
-    return locale === "en"
-      ? pathname === localePath || pathname === getCoatOfArmsPath(locale)
-      : pathname === localePath ||
-          pathname === localePath.slice(0, -1) ||
-          pathname === getCoatOfArmsPath(locale);
+    const normalizedPathname = pathname.replace(/\/+$/, "") || "/";
+    const localePath = getLocalePath(locale).replace(/\/+$/, "") || "/";
+    return (
+      normalizedPathname === localePath ||
+      normalizedPathname === getCoatOfArmsPath(locale)
+    );
   });
 
 /** @brief Resolves the locale used during the initial application render. */
