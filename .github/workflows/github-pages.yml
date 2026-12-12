@@ -20,7 +20,7 @@ jobs:
       - name: Node.js Environment Setup
         uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 26
           cache: "npm"
 
       - name: Dependency Installation
@@ -31,6 +31,13 @@ jobs:
 
       - name: Production Build Execution
         run: npm run build
+
+      - name: Generate Supported Route Pages
+        run: |
+          for route in fr it la nl coat-of-arms fr/coat-of-arms it/coat-of-arms la/coat-of-arms nl/coat-of-arms; do
+            mkdir -p "dist/$route"
+            cp dist/index.html "dist/$route/index.html"
+          done
 
       - name: Configure SPA Route Fallback
         run: cp dist/index.html dist/404.html
