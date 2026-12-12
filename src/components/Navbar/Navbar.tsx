@@ -1,4 +1,4 @@
-import { useState, useEffect, type MouseEvent } from "react";
+import { useState, useEffect, useRef, type MouseEvent } from "react";
 import {
   AppBar,
   Toolbar,
@@ -31,6 +31,7 @@ import coatOfArms from "@app/assets/coat-of-arms.png";
 const Navbar = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [showLogo, setShowLogo] = useState(false);
+  const mobileMenuButtonRef = useRef<HTMLButtonElement>(null);
   const [languageAnchor, setLanguageAnchor] = useState<HTMLElement | null>(
     null,
   );
@@ -54,6 +55,10 @@ const Navbar = () => {
 
   const handleDrawerToggle = () => {
     setMobileOpen(!mobileOpen);
+  };
+
+  const handleDrawerExited = () => {
+    window.setTimeout(() => mobileMenuButtonRef.current?.focus(), 0);
   };
 
   const handleLanguageOpen = (event: MouseEvent<HTMLElement>) => {
@@ -198,6 +203,7 @@ const Navbar = () => {
           </Box>
 
           <IconButton
+            ref={mobileMenuButtonRef}
             color="inherit"
             aria-label={translations.nav.openMenu}
             onClick={handleDrawerToggle}
@@ -214,6 +220,8 @@ const Navbar = () => {
         open={mobileOpen}
         onClose={handleDrawerToggle}
         slotProps={{
+          root: { disableRestoreFocus: true },
+          transition: { onExited: handleDrawerExited },
           paper: {
             sx: {
               bgcolor: "primary.main",
