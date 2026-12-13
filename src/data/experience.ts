@@ -25,8 +25,8 @@ export const experienceMetadata: ExperienceMetadata[] = [
     pointLinks: [
       null,
       {
-        linkText: "khangvum/answer-files",
-        linkUrl: "https://github.com/khangvum/answer-files",
+        linkText: "khangvum-com/answer-files",
+        linkUrl: "https://github.com/khangvum-com/answer-files",
       },
       null,
     ],
