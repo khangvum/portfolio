@@ -7,7 +7,8 @@ export type SeasonKey =
   | "LENT"
   | "ROSE"
   | "MARTYRDOM"
-  | "SOLEMNITIES";
+  | "SOLEMNITIES"
+  | "MARIAN";
 
 /** @brief Shared non-seasonal colors used by the application theme bridge. */
 export const themeTokens = {
@@ -84,5 +85,12 @@ export const seasons: Record<SeasonKey, Theme> = {
     secondary: { light: "#E8CF7A", main: "#D4AF37", dark: "#A8841C" },
     background: "#FFFBF0",
     paper: "#FFFFFF",
+  }),
+
+  MARIAN: make({
+    primary: { light: "#5B86C0", main: "#1E4F91", dark: "#112F5A" },
+    secondary: { light: "#E8CF7A", main: "#C9A227", dark: "#8F6F0E" },
+    background: "#EEF3F9",
+    paper: "#F8FAFD",
   }),
 };
