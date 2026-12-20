@@ -9,11 +9,7 @@ import "./Experience.css";
 const Experience = () => {
   const { translations } = useLanguage();
   return (
-    <Box
-      component="section"
-      className="exp-root"
-      id="experience"
-    >
+    <Box component="section" className="exp-root" id="experience">
       <Container maxWidth="xl">
         <Typography variant="h2" className="exp-header">
           {translations.experience.title}
@@ -72,14 +68,19 @@ const Experience = () => {
                                 <>
                                   {" "}
                                   (<i>{translations.experience.example}</i>{" "}
-                                  <a
-                                    href={link.linkUrl}
-                                    target="_blank"
-                                    rel="noreferrer"
-                                    className="job-link"
-                                  >
-                                    {link.linkText}
-                                  </a>
+                                  {link.map((repository, linkIndex) => (
+                                    <span key={repository.linkUrl}>
+                                      {linkIndex > 0 && ", "}
+                                      <a
+                                        href={repository.linkUrl}
+                                        target="_blank"
+                                        rel="noreferrer"
+                                        className="job-link"
+                                      >
+                                        {repository.linkText}
+                                      </a>
+                                    </span>
+                                  ))}
                                   )
                                 </>
                               )}
