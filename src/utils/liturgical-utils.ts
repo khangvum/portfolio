@@ -2,6 +2,7 @@
 export type LiturgicalSeason =
   | "SOLEMNITIES"
   | "MARTYRDOM"
+  | "MARIAN"
   | "ROSE"
   | "LENT"
   | "ADVENT"
@@ -57,7 +58,8 @@ const FIXED_SOLEMNITIES: FixedSolemnity[] = [
   { month: 10, day: 2, theme: "SOLEMNITIES" },  // November 2nd - All Souls' Day
   { month: 10, day: 9, theme: "SOLEMNITIES" },  // November 9th - Dedication of the Lateran Basilica
   { month: 10, day: 24, theme: "MARTYRDOM" },   // November 24th - St. Andrew Dung-Lac and Companions, Martyrs
-  { month: 11, day: 8, theme: "SOLEMNITIES" },  // December 8th - Solemnity of the Immaculate Conception
+  { month: 11, day: 7, theme: "MARIAN" },       // December 7th - Vigil of the Immaculate Conception
+  { month: 11, day: 8, theme: "MARIAN" },       // December 8th - Solemnity of the Immaculate Conception
   { month: 11, day: 26, theme: "MARTYRDOM" },   // December 26th - St. Stephen, the First Martyr
   { month: 11, day: 27, theme: "SOLEMNITIES" }, // December 27th - Solemnity of St. John, Apostle and Evangelist
   { month: 11, day: 28, theme: "MARTYRDOM" },   // December 28th - The Holy Innocents, Martyrs

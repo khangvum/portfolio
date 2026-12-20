@@ -17,6 +17,11 @@ type LitCalData =
   | { litcal?: LitCalEvent[] }
   | Record<string, unknown>;
 
+const MARIAN_EVENT_KEYS = new Set([
+  "ImmaculateConception",
+  "ImmaculateConception_vigil",
+]);
+
 const days: Record<string, number> = {
   Sun: 0,
   Mon: 1,
@@ -93,6 +98,7 @@ const mapLitCalToTheme = (
   userTimeZone: string,
 ): LiturgicalSeason | null => {
   if (!event) return null;
+  if (MARIAN_EVENT_KEYS.has(event.event_key ?? "")) return "MARIAN";
 
   const colors = (Array.isArray(event.color) ? event.color : [event.color])
     .filter(
@@ -184,8 +190,11 @@ export const fetchApiLiturgicalSeason = async (
     });
 
     if (todayEvents.length > 0) {
+      const marianEvent = todayEvents.find((event) =>
+        MARIAN_EVENT_KEYS.has(event.event_key ?? ""),
+      );
       todayEvents.sort((a, b) => (b.grade ?? 0) - (a.grade ?? 0));
-      const primaryEvent = todayEvents[0];
+      const primaryEvent = marianEvent ?? todayEvents[0];
       const mappedTheme = mapLitCalToTheme(primaryEvent, timeZone);
 
       if (mappedTheme) {
